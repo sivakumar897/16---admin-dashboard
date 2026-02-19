@@ -1,0 +1,132 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+
+/* LOGIN */
+.login-page{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.login-box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    width:300px;
+    text-align:center;
+}
+
+.login-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.login-box button{
+    width:100%;
+    padding:10px;
+    background:#667eea;
+    color:white;
+    border:none;
+}
+
+/* DASHBOARD */
+.dashboard{display:none;display:flex}
+
+.sidebar{
+    width:220px;
+    background:#111827;
+    color:white;
+    height:100vh;
+    padding:20px;
+}
+
+.sidebar ul{list-style:none;margin-top:20px}
+.sidebar li{
+    padding:12px;
+    cursor:pointer;
+    border-radius:8px;
+}
+.sidebar li:hover{background:#374151}
+
+.main{
+    flex:1;
+    background:#f3f4f6;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+.navbar{
+    background:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar input{
+    padding:8px;
+    width:200px;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    flex:1;
+    padding:20px;
+    border-radius:15px;
+    color:white;
+}
+
+.gradient1{background:linear-gradient(45deg,#3b82f6,#1e3a8a)}
+.gradient2{background:linear-gradient(45deg,#10b981,#065f46)}
+.gradient3{background:linear-gradient(45deg,#ef4444,#7f1d1d)}
+
+.section{display:none;padding:20px}
+.section.active{display:block}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+.add-btn{
+    padding:10px 15px;
+    background:#3b82f6;
+    color:white;
+    border:none;
+    margin-bottom:15px;
+}
+
+/* MODAL */
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:300px;
+}
